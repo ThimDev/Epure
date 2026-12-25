@@ -59,6 +59,10 @@ La liste complète est aussi dans l'extension, fichier `LICENCES.txt`.
 
 </details>
 
+## $\color{#63C08D}{\textsf{Code source}}$
+
+Épure est sous licence [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html). Le code source est envoyé gratuitement sur demande à [pro@thimdev.fr](mailto:pro@thimdev.fr).
+
 ---
 
 <div align="center">
